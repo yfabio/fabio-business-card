@@ -4,11 +4,11 @@ const ContactPage = () => {
       <h1 class="text-4xl capitalize font-bold text-center mb-2">
         Keep in Touch
       </h1>
-      <div class="max-w-4xl mx-auto shadow rounded p-6">
+      <div class="max-w-2xl text-md mx-auto shadow rounded p-4">
         <form>
           <div class="flex flex-col gap-2 mt-4">
             <label
-              class="block text-xl font-semibold"
+              class="block font-semibold"
               for="name">
               Name
             </label>
@@ -23,7 +23,7 @@ const ContactPage = () => {
           </div>
           <div class="flex flex-col gap-2 mt-4">
             <label
-              class="block text-xl font-semibold"
+              class="block  font-semibold"
               for="email">
               Email
             </label>
@@ -38,7 +38,7 @@ const ContactPage = () => {
           </div>
           <div class="flex flex-col gap-2 mt-4">
             <label
-              class="block text-xl font-semibold"
+              class="block  font-semibold"
               for="subject">
               Subject
             </label>
@@ -53,7 +53,7 @@ const ContactPage = () => {
           </div>
           <div class="flex flex-col gap-2 mt-4">
             <label
-              class="block text-xl font-semibold"
+              class="block  font-semibold"
               for="message">
               Message
             </label>
@@ -68,7 +68,7 @@ const ContactPage = () => {
           </div>
           <div class="flex justify-end">
             <button
-              class="bg-indigo-600 text-white py-2 px-4 rounded-sm shadow cursor-pointer font-semibold text-lg transition duration-300 hover:bg-indigo-900 mt-4"
+              class="bg-indigo-600 text-white py-1 px-4 rounded-sm shadow cursor-pointer font-semibold text-lg transition duration-300 hover:bg-indigo-900 mt-4"
               type="submit">
               Send Message
             </button>

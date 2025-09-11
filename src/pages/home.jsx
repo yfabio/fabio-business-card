@@ -1,7 +1,7 @@
 const HomePage = () => {
   return (
     <>
-      <div className="flex items-center justify-center gap-2">
+      <div className="flex items-center text-sm justify-center gap-2">
         <p className="bg-gray-600 py-2 px-2 text-white rounded-sm transition duration-200 hover:bg-gray-700">
           Desktop
         </p>
@@ -26,7 +26,7 @@ const HomePage = () => {
             alt="image"
           />
 
-          <div className="flex flex-col items-center gap-2 p-4">
+          <div className="flex flex-col text-lg items-center gap-2 p-4">
             <a
               className="flex items-center gap-2 font-bold text-center"
               href="https://github.com/yfabio/moviefx"
@@ -34,10 +34,8 @@ const HomePage = () => {
               <i className="fa-brands fa-github text-2xl"></i>
               <h2 className="text-2xl font-bold capitalize">moveifx</h2>
             </a>
-            <p className="font-thin text-xl">
-              This app is a replica of TMDB website
-            </p>
-            <p className="font-thin text-xl text-justify">
+            <p className="font-thin">This app is a replica of TMDB website</p>
+            <p className="font-thin text-justify">
               Language: <span className="font-semibold">Java</span>
             </p>
             <div className="flex gap-2">
@@ -51,7 +49,7 @@ const HomePage = () => {
           </div>
         </div>
       </div>
-      <div className="flex items-center justify-center mt-4 gap-2">
+      <div className="flex items-center justify-center text-sm mt-4 gap-2">
         <a
           className="bg-indigo-600 text-white py-2 px-4 border rounded-sm focus:bg-white focus:text-indigo-600 focus:border-indigo-600 hover:bg-white hover:text-indigo-600 hover:border-indigo-600"
           href="#">

@@ -17,18 +17,18 @@ const SkillsPage = () => {
     <>
       <div className="flex flex-col gap-4 mt-4">
         <h1 className="text-4xl font-bold text-center">Skills</h1>
-        <p className="text-xl text-center">
+        <p className="text-md text-center">
           These are the technologies that I have worked with. Checkout the
           projects page to see some of them in a project.
         </p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 mt-4 p-4">
+      <div className="grid grid-cols-1 text-md md:grid-cols-3 lg:grid-cols-4 gap-4 mt-4 p-4">
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaJava className="fa-brands fa-java text-6xl" />
-            <p className="text-2xl font-semibold">Java</p>
+            <FaJava className="fa-brands fa-java text-2xl" />
+            <p className="text-xl font-semibold">Java</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className="text-justify mt-4">
             I work with Java to build strong, reliable applications. It helps me
             create scalable backend solutions that support business needs.
           </p>
@@ -36,10 +36,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaJava className="fa-brands fa-java text-6xl" />
-            <p className="text-2xl font-semibold">JavaFX</p>
+            <FaJava className="fa-brands fa-java text-2xl" />
+            <p className="text-xl font-semibold">JavaFX</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className="text-justify mt-4">
             I use JavaFX for desktop development. It allows me to create
             interactive, user-friendly applications with smooth interfaces and
             animations.
@@ -48,10 +48,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaLeaf className="fa-solid fa-leaf text-6xl" />
-            <p className="text-2xl font-semibold">Spring Boot</p>
+            <FaLeaf className="fa-solid fa-leaf text-2xl" />
+            <p className="text-xl font-semibold">Spring Boot</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className=" text-justify mt-4">
             I work with Spring Boot to build backend services. It simplifies
             development, adds security, and supports scalable microservices for
             applications.
@@ -60,10 +60,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaNode className="fa-brands fa-node text-6xl" />
-            <p className="text-2xl font-semibold">NodeJs</p>
+            <FaNode className="fa-brands fa-node text-2xl" />
+            <p className="text-xl font-semibold">NodeJs</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className=" text-justify mt-4">
             I use Node.js for backend development. It helps me create fast,
             event-driven applications that handle multiple requests efficiently.
           </p>
@@ -71,10 +71,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaNodeJs className="fa-brands fa-node-js text-6xl" />
-            <p className="text-2xl font-semibold">ElectronJs</p>
+            <FaNodeJs className="fa-brands fa-node-js text-2xl" />
+            <p className="text-xl font-semibold">ElectronJs</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className=" text-justify mt-4">
             I build cross-platform desktop apps with Electron.js. It lets me
             combine web technologies into native-like applications for Windows,
             macOS, and Linux.
@@ -83,10 +83,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaJs className="fa-brands fa-js text-6xl" />
-            <p className="text-2xl font-semibold">JavaScript</p>
+            <FaJs className="fa-brands fa-js text-2xl" />
+            <p className="text-xl font-semibold">JavaScript</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className=" text-justify mt-4">
             I work with JavaScript daily. It is a flexible language that powers
             both frontend and backend development across different platforms.
           </p>
@@ -94,10 +94,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaHtml5 className="fa-brands fa-html5 text-6xl" />
-            <p className="text-2xl font-semibold">HTML</p>
+            <FaHtml5 className="fa-brands fa-html5 text-2xl" />
+            <p className="text-xl font-semibold">HTML</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className="text-justify mt-4">
             I use HTML to structure content on the web. It forms the foundation
             of web pages and applications I build.
           </p>
@@ -105,10 +105,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaCss3Alt className="fa-brands fa-css3-alt text-6xl" />
-            <p className="text-2xl font-semibold">CSS</p>
+            <FaCss3Alt className="fa-brands fa-css3-alt text-2xl" />
+            <p className="text-xl font-semibold">CSS</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className=" text-justify mt-4">
             I apply CSS to style applications. It ensures pages look clean,
             responsive, and visually appealing on desktops, tablets, and mobile.
           </p>
@@ -116,10 +116,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaReact className="fa-brands fa-react text-6xl" />
-            <p className="text-2xl font-semibold">React</p>
+            <FaReact className="fa-brands fa-react text-2xl" />
+            <p className="text-xl font-semibold">React</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className=" text-justify mt-4">
             I develop frontend applications with React. It helps me create
             dynamic user interfaces that update quickly without refreshing the
             entire page.
@@ -128,10 +128,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaAngular className="fa-brands fa-angular text-6xl" />
-            <p className="text-2xl font-semibold">Angular</p>
+            <FaAngular className="fa-brands fa-angular text-2xl" />
+            <p className="text-xl font-semibold">Angular</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className="text-justify mt-4">
             I work with Angular for frontend projects. It provides a strong
             framework for building scalable and well-structured single-page
             applications.
@@ -141,7 +141,7 @@ const SkillsPage = () => {
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
             <svg
-              className="w-16"
+              className="w-10"
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
               viewBox="0 0 54 33">
@@ -162,9 +162,9 @@ const SkillsPage = () => {
                 </clipPath>
               </defs>
             </svg>
-            <p className="text-2xl font-semibold">Tailwindcss</p>
+            <p className="text-xl font-semibold">Tailwindcss</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className="text-justify mt-4">
             I use TailwindCSS for styling. Its utility classNamees make it fast
             and efficient to design responsive, modern, and clean layouts.
           </p>
@@ -172,10 +172,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaBootstrap className="fa-brands fa-bootstrap text-6xl" />
-            <p className="text-2xl font-semibold">Bootstrap</p>
+            <FaBootstrap className="fa-brands fa-bootstrap text-2xl" />
+            <p className="text-xl font-semibold">Bootstrap</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className=" text-justify mt-4">
             I build responsive layouts with Bootstrap. It offers ready-to-use
             components that speed up development and maintain consistent design
             across projects.
@@ -185,7 +185,7 @@ const SkillsPage = () => {
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
             <svg
-              className="w-16"
+              className="w-14"
               xmlns="http://www.w3.org/2000/svg"
               version="1.1"
               viewBox="0 0 388.12 264.29"
@@ -239,9 +239,9 @@ const SkillsPage = () => {
                 </g>
               </g>
             </svg>
-            {/* <p className="text-2xl font-semibold">Mysql</p> */}
+            {/* <p className="text-xl font-semibold">Mysql</p> */}
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className=" text-justify mt-4">
             I work with MySQL for relational data. It ensures structured
             storage, reliable transactions, and strong performance in
             applications I develop.
@@ -251,7 +251,7 @@ const SkillsPage = () => {
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
             <svg
-              className="w-16"
+              className="w-10"
               viewBox="-4 0 264 264"
               xmlns="http://www.w3.org/2000/svg"
               preserveAspectRatio="xMinYMin meet">
@@ -269,9 +269,9 @@ const SkillsPage = () => {
                 fill="#FFF"
               />
             </svg>
-            <p className="text-2xl font-semibold">PostgreSQL</p>
+            <p className="text-xl font-semibold">PostgreSQL</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className=" text-justify mt-4">
             I use PostgreSQL for database solutions. It provides advanced
             features, strong reliability, and flexibility for managing complex
             data effectively.
@@ -281,7 +281,7 @@ const SkillsPage = () => {
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
             <svg
-              className="w-32"
+              className="w-24"
               fill="none"
               viewBox="0 0 1102 278"
               width="629.605335"
@@ -298,9 +298,9 @@ const SkillsPage = () => {
                 <path d="m1082.35 224.327c-1.98-1.083-3.47-2.658-4.66-4.528-1.09-1.968-1.69-4.035-1.69-6.299s.6-4.429 1.69-6.299c1.09-1.969 2.68-3.445 4.66-4.528 1.99-1.082 4.17-1.673 6.65-1.673s4.66.591 6.65 1.673c1.98 1.083 3.47 2.658 4.66 4.528 1.09 1.968 1.69 4.035 1.69 6.299s-.6 4.429-1.69 6.299c-1.09 1.969-2.68 3.445-4.66 4.528-1.99 1.082-4.17 1.673-6.65 1.673-2.38 0-4.66-.591-6.65-1.673zm12.21-1.477c1.68-.885 2.88-2.263 3.87-3.838.89-1.673 1.39-3.544 1.39-5.61 0-2.067-.5-3.937-1.39-5.611-.9-1.673-2.19-2.952-3.87-3.838-1.69-.886-3.48-1.378-5.56-1.378s-3.87.492-5.56 1.378c-1.68.886-2.88 2.264-3.87 3.838-.89 1.674-1.39 3.544-1.39 5.611 0 2.066.5 3.937 1.39 5.61.9 1.673 2.19 2.953 3.87 3.838 1.69.886 3.48 1.378 5.56 1.378s3.97-.492 5.56-1.378zm-10.92-3.444v-.886l.2-.099h.6c.19 0 .39-.098.49-.197.2-.196.2-.295.2-.492v-9.153c0-.197-.1-.394-.2-.492-.2-.197-.3-.197-.49-.197h-.6l-.2-.099v-.885l.2-.099h5.16c1.49 0 2.58.295 3.47.984.9.689 1.29 1.575 1.29 2.756 0 .886-.29 1.772-.99 2.362-.69.689-1.49 1.083-2.48 1.182l1.19.393 2.28 3.642c.2.295.4.394.7.394h.59l.1.098v.886l-.1.098h-3.07l-.2-.098-3.18-5.315h-.79v3.543c0 .197.1.394.2.492.2.197.3.197.49.197h.6l.2.099v.886l-.2.098h-5.26zm5.06-6.398c.8 0 1.49-.197 1.89-.689.39-.394.69-1.083.69-1.87 0-.788-.2-1.378-.59-1.87-.4-.492-1-.689-1.69-.689h-.4c-.2 0-.39.098-.49.197-.2.196-.2.295-.2.492v4.429z" />
               </g>
             </svg>
-            {/* <p className="text-2xl font-semibold">MongoDB</p>  */}
+            {/* <p className="text-xl font-semibold">MongoDB</p>  */}
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className="text-justify mt-4">
             I work with MongoDB for NoSQL storage. It handles unstructured data,
             scales easily, and supports applications requiring flexible schemas.
           </p>
@@ -308,10 +308,10 @@ const SkillsPage = () => {
 
         <div className="max-w-xs mx-auto rounded shadow p-6">
           <div className="flex items-center justify-center gap-2">
-            <FaGithub className="fa-brands fa-github text-6xl" />
-            <p className="text-2xl font-semibold">Github</p>
+            <FaGithub className="fa-brands fa-github text-2xl" />
+            <p className="text-xl font-semibold">Github</p>
           </div>
-          <p className="text-xl text-justify mt-4">
+          <p className="text-justify mt-4">
             I use GitHub for version control. It helps me collaborate, track
             changes, and manage code efficiently across different projects.
           </p>

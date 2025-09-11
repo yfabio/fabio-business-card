@@ -18,10 +18,10 @@ const SideMenu = () => {
         </div>
       </div>
       <nav className="mt-10">
-        <ul className="text-center text-xl space-y-4">
+        <ul className="text-center text-lg space-y-4">
           <li className="w-full cursor-pointer transition duration-300 hover:bg-gray-200">
             <NavLink
-              to={"/home"}
+              to={"/"}
               activeClassName="active"
               className="capitalize w-full block py-3">
               <i className="fa-solid fa-laptop-code mr-4"></i>projects

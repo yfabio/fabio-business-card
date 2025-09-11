@@ -8,12 +8,12 @@ import ContactPage from "./pages/contact";
 
 const App = () => {
   return (
-    <main className="flex flex-col md:flex-row">
+    <main className="flex flex-col justify-center md:flex-row">
       <SideMenu />
-      <section className="mt-10 p-4 flex-1">
+      <section className="p-4 flex-1">
         <Routes>
           <Route
-            path="/home"
+            path="/"
             Component={HomePage}
           />
           <Route
