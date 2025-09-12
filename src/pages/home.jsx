@@ -1,79 +1,157 @@
+import { FaGithub } from "react-icons/fa";
+
+import { useState, useEffect } from "react";
+
+const url = import.meta.env.VITE_GITHUB_API;
+const per_page = Number(import.meta.env.VITE_PER_PAGE);
+
 const HomePage = () => {
+  const [data, setData] = useState({
+    repos: [],
+    totalRepos: 0,
+    pages: 0,
+  });
+
+  const [page, setPage] = useState(1);
+
+  const fetchRepos = async (page = 1) => {
+    try {
+      let res = await fetch(
+        `${url}/users/yfabio/repos?per_page=${per_page}&page=${page}`
+      );
+
+      let data = await res.json();
+
+      const mapped = data.map((e) => {
+        return {
+          id: e.id,
+          name: e.name,
+          html_url: e.html_url,
+          description: e.description,
+          langauge: e.language,
+          topics: e.topics,
+        };
+      });
+
+      res = await fetch(`${url}/users/yfabio`);
+      data = await res.json();
+
+      const pages = Array.from(
+        { length: Math.ceil(data.public_repos / per_page) },
+        (_, i) => i + 1
+      );
+
+      setData({ repos: mapped, totalRepos: data.public_repos, pages: pages });
+    } catch (error) {
+      console.log(error);
+    }
+  };
+
+  useEffect(() => {
+    fetchRepos(page);
+  }, [page]);
+
+  const onTopicHandler = (e) => {
+    if (e.target.name === "All") {
+      setPage(page);
+      fetchRepos(page);
+    } else {
+      setData((data) => {
+        return {
+          ...data,
+          repos: data.repos.filter((repo) =>
+            repo.topics.includes(e.target.name)
+          ),
+        };
+      });
+    }
+  };
+
+  const onPreviousHandler = () => {
+    setPage((page) => page - 1);
+  };
+  const onNextPageHandler = (e) => {
+    const nextPage = Number(e.target.name);
+    setPage(nextPage);
+  };
+  const onNextHandler = () => {
+    setPage((page) => page + 1);
+  };
+
   return (
     <>
       <div className="flex items-center text-sm justify-center gap-2">
-        <p className="bg-gray-600 py-2 px-2 text-white rounded-sm transition duration-200 hover:bg-gray-700">
-          Desktop
-        </p>
-        <p className="bg-gray-600 py-2 px-2 text-white rounded-sm transition duration-200 hover:bg-gray-700">
-          Mobile
-        </p>
-        <p className="bg-gray-600 py-2 px-2 text-white rounded-sm transition duration-200 hover:bg-gray-700">
-          Web
-        </p>
-        <p className="bg-gray-600 py-2 px-2 text-white rounded-sm transition duration-200 hover:bg-gray-700">
-          Backend
-        </p>
-        <p className="bg-gray-600 py-2 px-2 text-white rounded-sm transition duration-200 hover:bg-gray-700">
-          Frontend
-        </p>
+        {[
+          "All",
+          ...new Set(data.repos.map((e) => e.topics).flat(Infinity)),
+        ].map((topic) => (
+          <button
+            key={topic}
+            name={topic}
+            onClick={onTopicHandler}
+            className="bg-gray-600 py-2 px-2 text-white rounded-sm transition duration-200 hover:bg-gray-700">
+            {topic}
+          </button>
+        ))}
       </div>
-      <div className="flex flex-col flex-wrap items-center md:flex-row gap-4 mt-4">
-        <div className="flex flex-col items-center w-64 rounded-md gap-2 shadow transition duration-300 hover:scale-105">
-          <img
-            className="w-full h-full object-cover"
-            src="https://raw.githubusercontent.com/yfabio/moviefx/master/screenshots/home.png"
-            alt="image"
-          />
-
-          <div className="flex flex-col text-lg items-center gap-2 p-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
+        {data.repos.map((repo) => (
+          <div
+            key={repo.id}
+            className="flex flex-col justify-center bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition">
+            <h3 className="text-2xl font-semibold text-gray-800 mb-2">
+              {repo.name}
+            </h3>
+            <p className="text-gray-600 mb-4">{repo.description}</p>
             <a
-              className="flex items-center gap-2 font-bold text-center"
-              href="https://github.com/yfabio/moviefx"
-              target="_blank">
-              <i className="fa-brands fa-github text-2xl"></i>
-              <h2 className="text-2xl font-bold capitalize">moveifx</h2>
+              href={repo.html_url}
+              target="_blank"
+              className="text-blue-500 hover:underline">
+              View on GitHub
             </a>
-            <p className="font-thin">This app is a replica of TMDB website</p>
-            <p className="font-thin text-justify">
-              Language: <span className="font-semibold">Java</span>
-            </p>
-            <div className="flex gap-2">
-              <p className="bg-green-600 text-white font-bold py-1 px-2 rounded-sm">
-                Desktop
-              </p>
-              <p className="bg-green-600 text-white font-bold py-1 px-2 rounded-sm">
-                Desktop
-              </p>
+            <div className="flex gap-2 mt-2">
+              {repo.topics.map((topic) => (
+                <p
+                  key={topic}
+                  className="bg-green-600 py-1 text-center text-white font-semibold text-sm px-2 rounded-sm">
+                  {topic}
+                </p>
+              ))}
             </div>
           </div>
-        </div>
+        ))}
       </div>
-      <div className="flex items-center justify-center text-sm mt-4 gap-2">
-        <a
-          className="bg-indigo-600 text-white py-2 px-4 border rounded-sm focus:bg-white focus:text-indigo-600 focus:border-indigo-600 hover:bg-white hover:text-indigo-600 hover:border-indigo-600"
-          href="#">
-          Previous
-        </a>
-        <div className="flex items-center gap-2">
-          <a
-            className="bg-indigo-600 text-white py-2 px-4 border rounded-sm focus:bg-white focus:text-indigo-600 focus:border-indigo-600 hover:bg-white hover:text-indigo-600 hover:border-indigo-600"
+      {data.totalRepos > per_page && (
+        <div className="flex items-center justify-center text-sm mt-4 gap-2">
+          <button
+            onClick={onPreviousHandler}
+            disabled={page === 1}
+            className="paginationButton"
             href="#">
-            1
-          </a>
-          <a
-            className="bg-indigo-600 text-white py-2 px-4 border rounded-sm focus:bg-white focus:text-indigo-600 focus:border-indigo-600 hover:bg-white hover:text-indigo-600 hover:border-indigo-600"
-            href="#">
-            2
-          </a>
+            Previous
+          </button>
+          <div className="flex items-center gap-2">
+            {data.pages &&
+              data.pages.map((value) => (
+                <button
+                  key={value}
+                  name={value}
+                  onClick={onNextPageHandler}
+                  className={`paginationButton ${
+                    page === value ? "paginationActive" : ""
+                  }`}>
+                  {value}
+                </button>
+              ))}
+          </div>
+          <button
+            onClick={onNextHandler}
+            disabled={page + per_page > data.totalRepos}
+            className="paginationButton">
+            Next
+          </button>
         </div>
-        <button
-          disabled
-          className="bg-indigo-600 text-white py-2 px-4 border rounded-sm disabled:opacity-50 focus:bg-white focus:text-indigo-600 focus:border-indigo-600 hover:bg-white hover:text-indigo-600 hover:border-indigo-600"
-          href="#">
-          Next
-        </button>
-      </div>
+      )}
     </>
   );
 };

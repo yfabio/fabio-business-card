@@ -3,3 +3,12 @@
 .active {
   @apply bg-gray-200;
 }
+
+.paginationButton {
+  @apply bg-indigo-600 text-white py-2 px-4 border rounded-sm hover:bg-white hover:text-indigo-600 hover:border-indigo-600 disabled:bg-gray-400 disabled:text-gray-200 disabled:border-gray-300 disabled:cursor-not-allowed
+    disabled:hover:bg-gray-400 disabled:hover:text-gray-200 disabled:hover:border-gray-300;
+}
+
+.paginationActive {
+  @apply bg-white border-indigo-600 text-indigo-600;
+}
