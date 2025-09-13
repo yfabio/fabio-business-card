@@ -1,10 +1,19 @@
 import { NavLink } from "react-router";
+
+import {
+  FaLaptopCode,
+  FaUser,
+  FaIdCard,
+  FaBolt,
+  FaEnvelope,
+} from "react-icons/fa";
+
 import profile from "../assets/fabio.png";
 
 const SideMenu = () => {
   return (
-    <aside className="w-full max-w-xs md:h-screen p-4 mt-10 flex-1 ">
-      <div className="flex flex-col md:flex-row items-center space-x-2">
+    <aside className="mx-auto max-w-lg w-full md:max-w-xs md:h-screen p-4 mt-10 flex-1 ">
+      <div className="flex flex-col items-center md:flex-row gap-2">
         <img
           className="w-24 object-cover object-center rounded-sm"
           src={profile}
@@ -18,45 +27,71 @@ const SideMenu = () => {
         </div>
       </div>
       <nav className="mt-10">
-        <ul className="text-center text-lg space-y-4">
+        <ul className="text-center text-lg capitalize space-y-4">
           <li className="w-full cursor-pointer transition duration-300 hover:bg-gray-200">
             <NavLink
               to={"/"}
-              activeClassName="active"
-              className="capitalize w-full block py-3">
-              <i className="fa-solid fa-laptop-code mr-4"></i>projects
+              end
+              className={({ isActive }) =>
+                isActive ? "active" : "w-full block py-3"
+              }>
+              <FaLaptopCode
+                size={20}
+                className="inline-block mr-4"
+              />
+              projects
             </NavLink>
           </li>
           <li className="w-full cursor-pointer transition duration-300 hover:bg-gray-200">
             <NavLink
               to={"/about"}
-              activeClassName="active"
-              className="capitalize w-full block py-3">
-              <i className="fa-solid fa-user mr-4"></i>about
+              className={({ isActive }) =>
+                isActive ? "active" : "w-full block py-3"
+              }>
+              <FaUser
+                size={20}
+                className="inline-block mr-4"
+              />
+              about
             </NavLink>
           </li>
           <li className="w-full cursor-pointer transition duration-300 hover:bg-gray-200">
             <NavLink
               to={"/resume"}
-              activeClassName="active"
-              className="capitalize w-full block py-3">
-              <i className="fa-solid fa-id-card mr-4"></i>resume
+              className={({ isActive }) =>
+                isActive ? "active" : "w-full block py-3"
+              }>
+              <FaIdCard
+                size={20}
+                className="inline-block mr-4"
+              />
+              resume
             </NavLink>
           </li>
           <li className="w-full cursor-pointer transition duration-300 hover:bg-gray-200">
             <NavLink
               to={"/skills"}
-              activeClassName="active"
-              className="capitalize w-full block py-3">
-              <i className="fa-solid fa-screwdriver-wrench mr-4"></i>skills
+              className={({ isActive }) =>
+                isActive ? "active" : "w-full block py-3"
+              }>
+              <FaBolt
+                size={20}
+                className="inline-block mr-4"
+              />
+              skills
             </NavLink>
           </li>
           <li className="w-full cursor-pointer transition duration-300 hover:bg-gray-200">
             <NavLink
               to={"/contact"}
-              activeClassName="active"
-              className="capitalize w-full block py-3">
-              <i className="fa-solid fa-envelope mr-4"></i>contact
+              className={({ isActive }) =>
+                isActive ? "active" : "w-full block py-3"
+              }>
+              <FaEnvelope
+                size={20}
+                className="inline-block mr-4"
+              />
+              contact
             </NavLink>
           </li>
         </ul>

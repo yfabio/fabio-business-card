@@ -1,15 +1,15 @@
 const ContactPage = () => {
   return (
     <>
-      <h1 class="text-4xl capitalize font-bold text-center mb-2">
+      <h1 className="text-4xl capitalize font-bold text-center mb-2">
         Keep in Touch
       </h1>
-      <div class="max-w-2xl text-md mx-auto shadow rounded p-4">
+      <div className="max-w-2xl text-md mx-auto shadow rounded p-4">
         <form>
-          <div class="flex flex-col gap-2 mt-4">
+          <div className="flex flex-col gap-2 mt-4">
             <label
-              class="block font-semibold"
-              for="name">
+              className="block font-semibold"
+              htmlFor="name">
               Name
             </label>
             <input
@@ -17,14 +17,14 @@ const ContactPage = () => {
               name="name"
               placeholder="Full Name"
               id="name"
-              class="py-2 rounded w-full border text-lg"
+              className="py-2 rounded w-full border text-lg"
               required
             />
           </div>
-          <div class="flex flex-col gap-2 mt-4">
+          <div className="flex flex-col gap-2 mt-4">
             <label
-              class="block  font-semibold"
-              for="email">
+              className="block  font-semibold"
+              htmlFor="email">
               Email
             </label>
             <input
@@ -32,14 +32,14 @@ const ContactPage = () => {
               name="email"
               placeholder="Email"
               id="email"
-              class="py-2 rounded w-full border text-lg"
+              className="py-2 rounded w-full border text-lg"
               required
             />
           </div>
-          <div class="flex flex-col gap-2 mt-4">
+          <div className="flex flex-col gap-2 mt-4">
             <label
-              class="block  font-semibold"
-              for="subject">
+              className="block  font-semibold"
+              htmlFor="subject">
               Subject
             </label>
             <input
@@ -47,14 +47,14 @@ const ContactPage = () => {
               name="subject"
               placeholder="Subject"
               id="subject"
-              class="py-2 rounded w-full border text-lg"
+              className="py-2 rounded w-full border text-lg"
               required
             />
           </div>
-          <div class="flex flex-col gap-2 mt-4">
+          <div className="flex flex-col gap-2 mt-4">
             <label
-              class="block  font-semibold"
-              for="message">
+              className="block  font-semibold"
+              htmlFor="message">
               Message
             </label>
             <textarea
@@ -63,12 +63,12 @@ const ContactPage = () => {
               placeholder="Message"
               id="message"
               rows="4"
-              class="py-2 rounded w-full border text-lg"
+              className="py-2 rounded w-full border text-lg"
               required></textarea>
           </div>
-          <div class="flex justify-end">
+          <div className="flex justify-end">
             <button
-              class="bg-indigo-600 text-white py-1 px-4 rounded-sm shadow cursor-pointer font-semibold text-lg transition duration-300 hover:bg-indigo-900 mt-4"
+              className="bg-indigo-600 text-white py-1 px-4 rounded-sm shadow cursor-pointer font-semibold text-lg transition duration-300 hover:bg-indigo-900 mt-4"
               type="submit">
               Send Message
             </button>

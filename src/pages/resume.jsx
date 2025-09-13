@@ -39,7 +39,7 @@ const ResumePage = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-2">
           {/* Tata */}
           <div className="flex flex-col items-center text-md gap-4 p-4 rounded border border-gray-400">
-            <h3 className="text-lg font-bold">Senior Programmer Analyst</h3>
+            <h3 className="text-lg font-bold">Developer Analyst</h3>
             <p className="capitalize font-semibold">
               tata consultancy services - <span>Sao Paulo</span>,<span>SP</span>
             </p>
