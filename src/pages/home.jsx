@@ -137,20 +137,9 @@ const HomePage = () => {
                 href="#">
                 Previous
               </button>
-              <div className="flex items-center gap-2">
-                {data.pages &&
-                  data.pages.map((value) => (
-                    <button
-                      key={value}
-                      name={value}
-                      onClick={onNextPageHandler}
-                      className={`paginationButton ${
-                        page === value ? "paginationActive" : ""
-                      }`}>
-                      {value}
-                    </button>
-                  ))}
-              </div>
+              <span className="text-lg font-thin text-center px-4">
+                page {page} of {Math.ceil(data.totalRepos / per_page)}
+              </span>
               <button
                 onClick={onNextHandler}
                 disabled={page + per_page > data.totalRepos}

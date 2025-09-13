@@ -5,7 +5,7 @@
 }
 
 .paginationButton {
-  @apply text-black font-medium border border-gray-300 rounded-sm py-2 px-4 hover:bg-indigo-600 hover:text-white disabled:bg-gray-400 disabled:text-gray-200 disabled:border-gray-300 disabled:cursor-not-allowed disabled:hover:bg-gray-400 disabled:hover:text-gray-200 disabled:hover:border-gray-300;
+  @apply w-20 text-black font-medium border text-center border-gray-300 rounded-sm py-2 px-4 hover:bg-indigo-600 hover:text-white disabled:bg-gray-400 disabled:text-gray-200 disabled:border-gray-300 disabled:cursor-not-allowed disabled:hover:bg-gray-400 disabled:hover:text-gray-200 disabled:hover:border-gray-300;
 }
 
 .paginationActive {

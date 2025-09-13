@@ -8,7 +8,7 @@ import ContactPage from "./pages/contact";
 
 const App = () => {
   return (
-    <main className="flex flex-col justify-center bg-gray-100 md:flex-row">
+    <main className="flex flex-col justify-center bg-gray-50 md:flex-row">
       <SideMenu />
       <section className="p-4 flex-1">
         <Routes>
