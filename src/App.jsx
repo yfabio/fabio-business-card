@@ -5,6 +5,7 @@ import AboutPage from "./pages/about";
 import ResumePage from "./pages/resume";
 import SkillsPage from "./pages/skills";
 import ContactPage from "./pages/contact";
+import NotFound from "./pages/notfound";
 
 const App = () => {
   return (
@@ -31,6 +32,10 @@ const App = () => {
           <Route
             path="/contact"
             Component={ContactPage}
+          />
+          <Route
+            path="*"
+            Component={NotFound}
           />
         </Routes>
       </section>
