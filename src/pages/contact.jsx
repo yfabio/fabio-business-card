@@ -5,7 +5,9 @@ const ContactPage = () => {
         Keep in Touch
       </h1>
       <div className="max-w-2xl text-md mx-auto shadow rounded p-4">
-        <form>
+        <form
+          action="https://formspree.io/f/xjkezzwl"
+          method="POST">
           <div className="flex flex-col gap-2 mt-4">
             <label
               className="block font-semibold"
