@@ -1,3 +1,6 @@
+import FilterButtons from "../components/FilterButtons";
+import GithubCard from "../components/GithubCard";
+import Pagination from "../components/Pagination";
 import Spinner from "../components/Spinner";
 
 import { useState, useEffect } from "react";
@@ -67,12 +70,15 @@ const HomePage = () => {
     }
   };
 
-  const onPreviousPageHandler = () => {
-    setPage((page) => page - 1);
-  };
-
-  const onNextPageHandler = () => {
-    setPage((page) => page + 1);
+  const onPageChangeHandler = (e) => {
+    switch (e.target.name) {
+      case "previous":
+        setPage((page) => page - 1);
+        break;
+      case "next":
+        setPage((page) => page + 1);
+        break;
+    }
   };
 
   return (
@@ -81,66 +87,25 @@ const HomePage = () => {
         <Spinner />
       ) : (
         <>
-          <div className="flex items-center text-sm justify-center gap-2">
-            {[
-              "All",
-              ...new Set(data.repos.map((e) => e.topics).flat(Infinity)),
-            ].map((topic) => (
-              <button
-                key={topic}
-                name={topic}
-                onClick={onTopicHandler}
-                className="bg-gray-600 py-2 px-2 text-white rounded-sm transition duration-200 hover:bg-gray-700">
-                {topic}
-              </button>
-            ))}
-          </div>
+          <FilterButtons
+            data={data}
+            onTopicHandler={onTopicHandler}
+          />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
             {data.repos.map((repo) => (
-              <div
+              <GithubCard
                 key={repo.id}
-                className="flex flex-col justify-center bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition">
-                <h3 className="text-2xl font-semibold text-gray-800 mb-2">
-                  {repo.name}
-                </h3>
-                <p className="text-gray-600 mb-4">{repo.description}</p>
-                <a
-                  href={repo.html_url}
-                  target="_blank"
-                  className="text-blue-500 hover:underline">
-                  View on GitHub
-                </a>
-                <div className="flex gap-2 mt-2">
-                  {repo.topics.map((topic) => (
-                    <p
-                      key={topic}
-                      className="bg-green-600 py-1 text-center text-white font-semibold text-sm px-2 rounded-sm">
-                      {topic}
-                    </p>
-                  ))}
-                </div>
-              </div>
+                repo={repo}
+              />
             ))}
           </div>
           {data.totalRepos > per_page && (
-            <div className="flex items-center justify-center text-sm mt-8 gap-2">
-              <button
-                onClick={onPreviousPageHandler}
-                disabled={page === 1}
-                className="paginationButton"
-                href="#">
-                Previous
-              </button>
-              <span className="text-lg font-thin text-center px-4">
-                page {page} of {data.pages}
-              </span>
-              <button
-                onClick={onNextPageHandler}
-                disabled={page + per_page > data.totalRepos}
-                className="paginationButton">
-                Next
-              </button>
-            </div>
+            <Pagination
+              page={page}
+              per_page={per_page}
+              data={data}
+              onChange={onPageChangeHandler}
+            />
           )}
         </>
       )}
