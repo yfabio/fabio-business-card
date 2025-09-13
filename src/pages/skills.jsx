@@ -165,7 +165,7 @@ const SkillsPage = () => {
             <p className="text-xl font-semibold">Tailwindcss</p>
           </div>
           <p className="text-justify mt-4">
-            I use TailwindCSS for styling. Its utility classNamees make it fast
+            I use TailwindCSS for styling. Its utility class name make it fast
             and efficient to design responsive, modern, and clean layouts.
           </p>
         </div>

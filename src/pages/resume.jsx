@@ -41,7 +41,8 @@ const ResumePage = () => {
           <div className="flex flex-col items-center text-md gap-4 p-4 rounded border border-gray-400">
             <h3 className="text-lg font-bold">Developer Analyst</h3>
             <p className="capitalize font-semibold">
-              tata consultancy services - <span>Sao Paulo</span>,<span>SP</span>
+              tata consultancy services - <span>Sao Paulo</span>,{" "}
+              <span>SP</span>
             </p>
             <p className="font-semibold">
               <span>December/2020</span> - <span>Present</span>
@@ -85,7 +86,7 @@ const ResumePage = () => {
           <div className="flex flex-col items-center text-md gap-4 p-4 rounded border border-gray-300">
             <h3 className="text-lg font-bold">Software Analyst</h3>
             <p className="capitalize font-semibold">
-              cognizant - <span>Sao Paulo</span>,<span>SP</span>
+              cognizant - <span>Sao Paulo</span>, <span>SP</span>
             </p>
             <p className="font-semibold">
               <span>April/2020</span> - <span>December/2020</span>
@@ -129,7 +130,7 @@ const ResumePage = () => {
           <div className="flex flex-col items-center text-md gap-4 p-4 rounded border border-gray-200">
             <h3 className="text-lg font-bold">Junior Developer</h3>
             <p className="capitalize font-semibold">
-              accenture - <span>Sao Paulo</span>,<span>SP</span>
+              accenture - <span>Sao Paulo</span>, <span>SP</span>
             </p>
             <p className="font-semibold">
               <span>April/2020</span> - <span>December/2020</span>
