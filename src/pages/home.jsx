@@ -37,10 +37,7 @@ const HomePage = () => {
       res = await fetch(`${url}/users/yfabio`);
       data = await res.json();
 
-      const pages = Array.from(
-        { length: Math.ceil(data.public_repos / per_page) },
-        (_, i) => i + 1
-      );
+      const pages = Math.ceil(data.public_repos / per_page);
 
       setData({ repos: mapped, totalRepos: data.public_repos, pages: pages });
     } catch (error) {
@@ -70,14 +67,11 @@ const HomePage = () => {
     }
   };
 
-  const onPreviousHandler = () => {
+  const onPreviousPageHandler = () => {
     setPage((page) => page - 1);
   };
-  const onNextPageHandler = (e) => {
-    const nextPage = Number(e.target.name);
-    setPage(nextPage);
-  };
-  const onNextHandler = () => {
+
+  const onNextPageHandler = () => {
     setPage((page) => page + 1);
   };
 
@@ -131,17 +125,17 @@ const HomePage = () => {
           {data.totalRepos > per_page && (
             <div className="flex items-center justify-center text-sm mt-8 gap-2">
               <button
-                onClick={onPreviousHandler}
+                onClick={onPreviousPageHandler}
                 disabled={page === 1}
                 className="paginationButton"
                 href="#">
                 Previous
               </button>
               <span className="text-lg font-thin text-center px-4">
-                page {page} of {Math.ceil(data.totalRepos / per_page)}
+                page {page} of {data.pages}
               </span>
               <button
-                onClick={onNextHandler}
+                onClick={onNextPageHandler}
                 disabled={page + per_page > data.totalRepos}
                 className="paginationButton">
                 Next
