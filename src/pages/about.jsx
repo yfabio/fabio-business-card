@@ -33,7 +33,7 @@ const AboutPage = () => {
             </li>
             <li className="flex justify-between">
               <span>Email</span>
-              <span>yfabioyasuo@gmail</span>
+              <span>fabio_yasuo@yahoo.com.br</span>
             </li>
           </ul>
         </div>
