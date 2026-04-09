@@ -1,6 +1,7 @@
 import { FaCheck, FaLinkedin } from "react-icons/fa";
 
 import ocjpse17 from "../assets/ocpjse17.jpg";
+import lpie from "../assets/lpie.png";
 
 const ResumePage = () => {
   return (
@@ -235,19 +236,37 @@ const ResumePage = () => {
       </div>
       {/* Cetifications */}
       <div className="flex flex-col items-center rounded shadow p-4 mt-4">
-        <h2 className="text-2xl font-bold mt-4">Certification</h2>
-        <div className="flex items-center justify-center text-md mt-4">
-          <div className="flex flex-col md:flex-row gap-2 items-center rounded-sm">
-            <img
-              className="w-96"
-              src={ocjpse17}
-              alt="JavaSE17"
-            />
+        <h2 className="text-2xl font-bold mt-4">Certifications</h2>
+        <div className="flex items-center justify-center gap-10 text-md mt-4">
+          <div className="flex flex-col md:flex-row items-center rounded-sm">
+            <div className="w-60 h-48 overflow-hidden rounded-md">
+              <img
+                className="w-full h-full object-contain"
+                src={ocjpse17}
+                alt="JavaSE17"
+              />
+            </div>
             <div>
               <h3 className="font-semibold">Oracle Certified Professional</h3>
               <p>Java SE 17 Developer</p>
               <p>Oracle</p>
               <p>2024</p>
+            </div>
+          </div>
+
+          <div className="flex flex-col md:flex-row items-center rounded-sm">
+            <div className="w-42 h-28 overflow-hidden rounded-md">
+              <img
+                className="w-full h-full object-contain"
+                src={lpie}
+                alt="LPI Essentials"
+              />
+            </div>
+            <div>
+              <h3 className="font-semibold">Linux Professional Institute</h3>
+              <p>LPI Essentials</p>
+              <p>LPI</p>
+              <p>2026</p>
             </div>
           </div>
         </div>
